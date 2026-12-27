@@ -26,9 +26,9 @@ class GreetingScreenshotTest {
       MyApplicationTheme {
         LoginScreen(
           employees = emptyList(),
-          onLoginWithCredentials = { _, _, onResult -> onResult(true, "") },
-          onRegister = { _, _, _, _, onResult -> onResult(true, "") },
-          onGoogleSignIn = { _, _, onResult -> onResult(true, "") },
+          onLoginWithCredentials = { _, _, _, onResult -> onResult(true, "") },
+          onCreateCompany = { _, _, _, _, _, _, onResult -> onResult(true, "") },
+          onGoogleSignIn = { _, _, _, onResult -> onResult(true, "") },
           onQuickLogin = { }
         )
       }
